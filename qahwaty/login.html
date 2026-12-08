@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قهوتي | Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <main>
+    <div class="container">
+      <div class="auth-wrap">
+        <form class="form-card" id="login-form" novalidate>
+          <h1>Welcome back</h1>
+          <p class="muted" style="margin-bottom:18px;">Log in to see your orders and check out faster.</p>
+          <div id="form-error"></div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" autocomplete="email">
+            <div class="field-error" data-for="email"></div>
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" autocomplete="current-password">
+            <div class="field-error" data-for="password"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-btn">Login</button>
+          <p class="auth-switch">New here? <a href="register.html" id="switch-link">Create an account</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock-data.js"></script>
+  <script src="js/mock-api.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages/auth-pages.js"></script>
+</body>
+</html>
